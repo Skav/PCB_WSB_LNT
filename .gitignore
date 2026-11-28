@@ -1,0 +1,28 @@
+**/History/
+**/__Previews/
+**/Project Logs for */
+
+**/Project Outputs for */*
+!**/Project Outputs for */*.gbr
+
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.Dat
+*.LDB
+*.~*
+*.bak
+*.Zip
+*.$$$
+
+*.DsnWrk
+*.PrjPcbUser
+*.OutJobUser
+Status Report.Txt
+Annotation Report.ERR
+*.htm
+*.rep
+
+Thumbs.db
+desktop.ini
+.DS_Store
